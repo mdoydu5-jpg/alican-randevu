@@ -5,7 +5,7 @@ Bilgisayardan yapmak daha rahattır. Telegram, ayrı hat ve mesaj ücreti yoktur
 ## 1. Cloudflare
 1. https://dash.cloudflare.com adresinde ücretsiz hesap aç. Hesap Ali'nin adına olursa site de onun olur.
 2. **Storage & Databases > D1** bölümünde `berber` adlı bir veritabanı oluştur. İçine bir şey yazma, tabloları site kendi kurar.
-3. **Workers & Pages > Create** ile yeni bir Worker oluştur. Verdiğin ad site adresinin başı olur: `alicanhair` yazarsan `alicanhair.hesapadi.workers.dev`.
+3. **Workers & Pages > Create** ile yeni bir Worker oluştur. Verdiğin ad site adresinin başı olur: `alican-randevu` yazarsan `alican-randevu.hesapadi.workers.dev`.
 4. **Edit code** de, içindeki her şeyi sil, `worker.js` dosyasının tamamını yapıştır ve **Deploy** de.
 
 ## 2. Worker ayarları
