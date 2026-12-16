@@ -1,0 +1,10 @@
+{
+  "name": "alicanhair",
+  "main": "worker.js",
+  "compatibility_date": "2025-01-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "d1_databases": [{ "binding": "DB", "database_name": "alican-randevu", "database_id": "79b774e0-b288-4555-b67a-497a468917e4" }],
+  "triggers": { "crons": ["*/5 * * * *"] },
+  "observability": { "enabled": true }
+}
