@@ -1,4 +1,4 @@
-# Ali Can Hair Stylist randevu sitesi: kurulum
+# Alican Hair Stylist randevu sitesi: kurulum
 
 Bilgisayardan yapmak daha rahattır. Telegram, ayrı hat ve mesaj ücreti yoktur. Cloudflare menü adları zamanla biraz değişebilir.
 
@@ -38,6 +38,6 @@ Siteden kendi numaranla randevu al. Ali'nin telefonuna bildirim düşmeli, saat 
 Alan adını Cloudflare hesabına ekle, Worker'ın **Domains** bölümünden bağla. Bunu Ali bildirimleri açmadan önce yap; sonra yaparsan 3. adımı yeni adreste tekrarla.
 
 ## Bilinmesi gerekenler
-- Site tek berbere (tek koltuğa) göre çalışır.
+- Aynı saate usta sayısı kadar randevu alınır. Ustalar ve hizmetler panelden eklenip çıkarılır.
 - Randevu saatine 90 dakikadan az kala alınan randevular için ayrıca hatırlatma gitmez.
 - Kayıtlar 90 gün sonra silinir.
